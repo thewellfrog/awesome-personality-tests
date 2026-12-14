@@ -54,6 +54,7 @@ Typologies are popular for self-reflection and shared vocabulary, though peer-re
 - [16Personalities](https://www.16personalities.com/) - Free, widely taken NERIS/MBTI-style personality test blending four-letter types with Big Five-like Identity (Assertive/Turbulent) scales.
 - [Truity](https://www.truity.com/) - Commercial portal offering free summary versions of MBTI-style, Enneagram, Big Five and Holland Code tests, with paid full reports.
 - [awesome-mbti](https://github.com/HenryLau7/awesome-mbti) - Curated GitHub list focused specifically on MBTI tests and type resources.
+- [Seven Heavenly Virtues Test](https://sevenheavenlyvirtuestest.com/) - Free 35-statement self-reflection quiz that shows all seven virtue scores as percentages with a chart and no signup, with a companion [7 Deadly Sins Test](https://sevenheavenlyvirtuestest.com/7-deadly-sins-test) in the same format. It is for entertainment, not a validated inventory; an optional written report is paid.
 
 ## Attachment and Relationship Assessments
 
