@@ -64,6 +64,7 @@ Validated dimensional measures and self-checks for how you handle closeness, con
 - [The Attachment Project](https://www.attachmentproject.com/) - Popular free five-minute attachment quiz and educational articles; paid courses and workbooks are offered alongside the free quiz.
 - [Taro's Tarot Attachment Style Quiz](https://tarostarot.com/attachment-style-quiz) - Free, no-signup self-check across secure, anxious, dismissive-avoidant and fearful-avoidant patterns.
 - [Attachagram](https://attachagram.com/) - Free browser conversation card game for couples to explore relationship patterns together with no login or app required.
+- [Free Personality Test: Attachment Style Test](https://free-personality-test.com/quizzes/attachment-style-test.html) - Free, no-signup 12-question self-check across secure, anxious, avoidant and fearful-avoidant patterns; an informal self-reflection quiz, not a validated research measure.
 
 ## Open Item Pools and Public Datasets
 
