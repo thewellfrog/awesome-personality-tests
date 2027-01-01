@@ -54,6 +54,7 @@ Typologies are popular for self-reflection and shared vocabulary, though peer-re
 - [16Personalities](https://www.16personalities.com/) - Free, widely taken NERIS/MBTI-style personality test blending four-letter types with Big Five-like Identity (Assertive/Turbulent) scales.
 - [Truity](https://www.truity.com/) - Commercial portal offering free summary versions of MBTI-style, Enneagram, Big Five and Holland Code tests, with paid full reports.
 - [awesome-mbti](https://github.com/HenryLau7/awesome-mbti) - Curated GitHub list focused specifically on MBTI tests and type resources.
+- [Typeza](https://typeza.ai/socionics-test) - Free socionics test that shows your type without signup; with a free account you can invite someone and see which of the 16 relations you share. A longer write-up about two people is paid.
 
 ## Attachment and Relationship Assessments
 
